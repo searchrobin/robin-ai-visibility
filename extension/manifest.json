@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Robin AI Visibility – AI Search Checker",
+  "short_name": "Robin AI Visibility",
+  "version": "1.0.0",
+  "description": "Free AI search checker by Search Robin. See if ChatGPT, Gemini, Perplexity and Google AI Overviews can find and quote any page.",
+  "homepage_url": "https://searchrobin.com/tools/ai-visibility-checker/",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "action": {
+    "default_title": "Check this page's AI visibility",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+  },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+}
